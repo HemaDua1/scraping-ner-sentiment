@@ -1,12 +1,7 @@
-# Virtual environment (located outside project folders)
 venv/
 env/
 ENV/
-
-# Environment variables
 .env
-
-# Python
 __pycache__/
 *.py[cod]
 *$py.class
@@ -27,68 +22,44 @@ wheels/
 *.egg-info/
 .installed.cfg
 *.egg
-
-# IDE
 .vscode/
 .idea/
 *.swp
 *.swo
 *~
-
-# OS
 .DS_Store
 Thumbs.db
-
-# Project-specific directories
 SEBI/texts/
 IOSCO/screenshots/
 IRN/exports/
-
-# Database screenshots and images
 *.jpg
 *.png
 *.jpeg
 *.gif
-database_structure.jpg
-
-
-
-# Log files
+!SEBI/database_structure.jpg
+!IRN/database_structure.jpg
+!IOSCO/database_structure.jpg
 *.log
 logs/
-
-# Temporary files
 temp/
 tmp/
 *.tmp
-
-# Jupyter Notebook checkpoints
 .ipynb_checkpoints/
-
-# Chrome driver and browser files
 chromedriver.exe
 geckodriver.exe
-
-# Data exports and backups
 *.csv
 *.json
 *.xlsx
 backup/
 exports/
 data_exports/
-
-# Model files and checkpoints (for NLP models)
 models/
 checkpoints/
 *.pkl
 *.joblib
-
-# Test files and coverage
 .coverage
 .pytest_cache/
 htmlcov/
 .tox/
-
-# Documentation builds
 docs/_build/
 site/

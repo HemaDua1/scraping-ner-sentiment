@@ -1,0 +1,13 @@
+selenium==4.15.2
+spacy==3.7.2
+transformers==4.35.2
+torch==2.1.1
+pydantic==2.5.0
+pymongo==4.6.0
+requests==2.31.0
+python-dotenv==1.0.0
+
+# After installing the above packages, run the following command to download the spaCy English model:
+# python -m spacy download en_core_web_sm
+
+
